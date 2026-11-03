@@ -12,7 +12,7 @@
 - **내가 한 일**: 어느 카메라 화면을 볼지 고르고, 근거가 보이면 답하고 안 보이면 보류하도록 모델을 학습시키고, 확신이 낮은 답은 내보내지 않는 3단계 구조를 설계하고 구현했습니다.
 - **검증 방식**: 평가 데이터를 열기 전에 모델, 임계값, 분석 규칙을 해시로 고정하고, 기존 평가와 겹치지 않는 260개 사건으로 한 번만 평가했습니다.
 - **결과**: 같은 모델에 "모르면 모른다고 하라"는 프롬프트만 준 경우보다 맞는 답 공개가 **140 → 247건 (+41.2%p)**, 잘못 내보낸 답은 **27 → 0건**
-- **논문**: IEEE Access 제1저자 (심사 중)
+- **논문**: IEEE Access 제1저자 (Minor Revision)
 
 ## 3단계 파이프라인
 
@@ -114,6 +114,6 @@ python outputs/b1_open_20260806/b1_open_analysis.py
 
 ## 논문
 
-김유석 외, *Role-Separated Selective Response for Question Answering in Multi-View Video Surveillance*, IEEE Access (심사 중). 원고는 게재 확정 후 공개합니다.
+김유석 외, *Role-Separated Selective Response for Question Answering in Multi-View Video Surveillance*, IEEE Access (Minor Revision). 원고는 게재 확정 후 공개합니다.
 
 관제 보조용 의사결정 지원 연구이며, 공개된 답도 사람의 확인이 필요합니다. 라이선스는 따로 정하지 않았습니다(열람 목적 공개).
