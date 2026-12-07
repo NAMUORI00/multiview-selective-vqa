@@ -1,7 +1,7 @@
 # Multi-View Selective VQA — 근거가 충분할 때만 답하는 다중 시점 영상 질의응답
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Transformers](https://img.shields.io/badge/HF_Transformers-4.57-FFD21E?logo=huggingface&logoColor=black) ![PEFT LoRA](https://img.shields.io/badge/PEFT-LoRA_r16-8A2BE2)
-![vLLM](https://img.shields.io/badge/vLLM-inference-30A2FF) ![Qwen3-VL-8B](https://img.shields.io/badge/VLM-Qwen3--VL--8B--Instruct-615CED) ![Docker](https://img.shields.io/badge/Docker-CUDA_12.4-2496ED?logo=docker&logoColor=white) ![Paper](https://img.shields.io/badge/IEEE_Access-under_review-00629B)
+![vLLM](https://img.shields.io/badge/vLLM-inference-30A2FF) ![Qwen3-VL-8B](https://img.shields.io/badge/VLM-Qwen3--VL--8B--Instruct-615CED) ![Docker](https://img.shields.io/badge/Docker-CUDA_12.4-2496ED?logo=docker&logoColor=white) [![Paper](https://img.shields.io/badge/IEEE_Access-published-00629B)](https://doi.org/10.1109/ACCESS.2026.3752095)
 
 > Multi-camera surveillance QA that separates three decisions: which camera view to send to a vision-language model, whether to answer or abstain, and whether to release the answer.
 > On a pre-registered, sealed 260-event evaluation (MEVA-KF1), the LoRA answer–abstention policy released 247 correct answers with 0 wrong releases on the selected views, +41.2 pp over an explicit-abstention prompt.
@@ -12,7 +12,7 @@
 - **내가 한 일**: 어느 카메라 화면을 볼지 고르고, 근거가 보이면 답하고 안 보이면 보류하도록 모델을 학습시키고, 확신이 낮은 답은 내보내지 않는 3단계 구조를 설계하고 구현했습니다.
 - **검증 방식**: 평가 데이터를 열기 전에 모델, 임계값, 분석 규칙을 해시로 고정하고, 기존 평가와 겹치지 않는 260개 사건으로 한 번만 평가했습니다.
 - **결과**: 같은 모델에 "모르면 모른다고 하라"는 프롬프트만 준 경우보다 맞는 답 공개가 **140 → 247건 (+41.2%p)**, 잘못 내보낸 답은 **27 → 0건**
-- **논문**: IEEE Access 제1저자 (Minor Revision)
+- **논문**: IEEE Access(SCIE) 게재, 제1저자 ([doi:10.1109/ACCESS.2026.3752095](https://doi.org/10.1109/ACCESS.2026.3752095))
 
 ## 3단계 파이프라인
 
@@ -114,6 +114,6 @@ python outputs/b1_open_20260806/b1_open_analysis.py
 
 ## 논문
 
-김유석 외, *Role-Separated Selective Response for Question Answering in Multi-View Video Surveillance*, IEEE Access (Minor Revision). 원고는 게재 확정 후 공개합니다.
+김유석, 김용운, 변영철, *Role-Separated Selective Response for Question Answering in Multi-View Video Surveillance*, IEEE Access, 2026 (Early Access, 2026년 11월 9일 온라인 게재). [doi:10.1109/ACCESS.2026.3752095](https://doi.org/10.1109/ACCESS.2026.3752095)
 
 관제 보조용 의사결정 지원 연구이며, 공개된 답도 사람의 확인이 필요합니다. 라이선스는 따로 정하지 않았습니다(열람 목적 공개).
